@@ -1,0 +1,8 @@
+{
+  "name": "wrightcapbot-repo-pflege",
+  "version": "1.0.0",
+  "description": "Repository-Pflege \u00e2\u20ac\u201d Code-Repos verwalten",
+  "type": "extension",
+  "min_version": "1.0.0",
+  "repository": "https://github.com/jarvix-code/wrightcapbot-repo-pflege"
+}
